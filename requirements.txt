@@ -1,0 +1,4 @@
+# Direct imports in src/adsb.py: opensky_api, pandas
+# opensky-api is not published on PyPI; install the official client from GitHub.
+pandas==2.2.3
+opensky-api @ git+https://github.com/openskynetwork/opensky-api.git@5b0392bc1f5d4511c1742e7396974581d6a45cb1#subdirectory=python
